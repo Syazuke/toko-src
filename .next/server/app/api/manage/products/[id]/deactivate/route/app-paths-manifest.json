@@ -1,0 +1,3 @@
+{
+  "/api/manage/products/[id]/deactivate/route": "app/api/manage/products/[id]/deactivate/route.js"
+}

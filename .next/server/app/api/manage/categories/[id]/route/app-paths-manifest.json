@@ -1,0 +1,3 @@
+{
+  "/api/manage/categories/[id]/route": "app/api/manage/categories/[id]/route.js"
+}

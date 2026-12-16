@@ -1,0 +1,3 @@
+{
+  "/api/manage/employees/[id]/deactivate/route": "app/api/manage/employees/[id]/deactivate/route.js"
+}
